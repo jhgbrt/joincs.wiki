@@ -1,6 +1,14 @@
 ## Join CSharp
 
-Simple, Roslyn-based tool to join a bunch of .cs files into one.
+Simple, Roslyn-based tool to join a bunch of .cs files into one. It does the following
+
+- group & order all using statements at the top of the file
+- add assembly-level attributes (if any)
+- add extern aliases (if any)
+- add all code that is scoped in a namespace, grouped per namespace. Namespaces are added in alphabetical order
+- add all code that is not in a namespace
+
+You can provide a comma-separated list of preprocessor directives if needed. 
 
 ## Installation
 
